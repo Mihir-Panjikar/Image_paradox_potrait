@@ -1,0 +1,6 @@
+{
+  "prompt": "A surreal, high-contrast photograph of a massive formation of thousands of long, black obsidian needles suspended in a white misty void. Every individual needle is oriented at a sharp 45-degree angle pointing towards the bottom-right corner (local downward trend). However, the needles are positioned such that the entire massive cloud of them forms a clear, undeniable diagonal arc sweeping from the bottom-left up to the top-right (global upward trend). No floor, no grid, no horizon. The lighting is harsh and directional, creating a sense of physical weight and cognitive dissonance. --ar 4:5 --stylize 250",
+  "model": "Imagen 4",
+  "paradox": "Simpson's Paradox",
+  "visual_logic": "Individual needles point downward (local trend), but their collective arrangement forms an ascending arc (global trend). By removing the grid, the contradiction becomes a physical property of the object rather than a chart-like representation."
+}
